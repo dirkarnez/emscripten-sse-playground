@@ -10,6 +10,7 @@ emscripten-simd-playground
     #include <arm_neon.h>                // Include the header
     uint8x16_t v = vdupq_n_u8(1);       // Example: Initialize NEON register
     ```
+  - https://github.com/emscripten-core/emscripten/blob/main/test/neon/test_neon_wasm_simd.cpp
 - x64
   - [x64 (amd64) intrinsics list | Microsoft Learn](https://learn.microsoft.com/en-us/cpp/intrinsics/x64-amd64-intrinsics-list?view=msvc-170)
     
